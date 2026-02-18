@@ -20,12 +20,14 @@ Localized hubs: [简体中文](README.zh-CN.md) · [日本語](README.ja.md) · 
 | Operate runtime (day-2 runbook) | [operations-runbook.md](operations-runbook.md) |
 | Troubleshoot install/runtime/channel issues | [troubleshooting.md](troubleshooting.md) |
 | Run Matrix encrypted-room setup and diagnostics | [matrix-e2ee-guide.md](matrix-e2ee-guide.md) |
+| Understand the agent architecture | [agent-architecture.md](agent-architecture.md) |
 | Browse docs by category | [SUMMARY.md](SUMMARY.md) |
 | See project PR/issue docs snapshot | [project-triage-snapshot-2026-02-18.md](project-triage-snapshot-2026-02-18.md) |
 
 ## Quick Decision Tree (10 seconds)
 
 - Need first-time setup or install? → [getting-started/README.md](getting-started/README.md)
+- Need to understand agent internals, tools, memory, delegation? → [agent-architecture.md](agent-architecture.md)
 - Need exact CLI/config keys? → [reference/README.md](reference/README.md)
 - Need production/service operations? → [operations/README.md](operations/README.md)
 - Seeing failures or regressions? → [troubleshooting.md](troubleshooting.md)
